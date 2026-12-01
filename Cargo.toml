@@ -27,5 +27,5 @@ ndarray = "0.16"
 sha2 = "0.10"
 prometheus = { version = "0.13", default-features = false }
 blueprint-crypto = { git = "https://github.com/tangle-network/blueprint", rev = "54f06f2e8cc697435c862f9e24fcefe45aab3324", package = "blueprint-crypto" }
-libp2p = { version = "0.54", features = ["identify"] }
+libp2p = { git = "https://github.com/libp2p/rust-libp2p", rev = "efc2bfc156b592838c7d469dab345714069619d6", version = "0.57.0", features = ["identify", "ed25519"] }
 crossbeam-channel = "0.5"
