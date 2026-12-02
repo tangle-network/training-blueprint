@@ -75,7 +75,7 @@ async fn main() -> Result<(), blueprint_sdk::Error> {
     // `NetworkServiceHandle` API.
     let instance_key_pair = K256Ecdsa::generate_with_seed(None)
         .map_err(|e| blueprint_sdk::Error::Other(format!("key generation failed: {e}")))?;
-    let local_key = libp2p::identity::Keypair::generate_ed25519();
+    let local_key = libp2p_identity::Keypair::generate_ed25519();
 
     let net_config = NetConfig::<K256Ecdsa> {
         network_name: "distributed-training-http".to_string(),

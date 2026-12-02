@@ -168,7 +168,7 @@ async fn spawn_harness(adapter_uri: String) -> Result<Option<BlueprintHarness>> 
             // Minimal local libp2p service: no bootstrap, no discovery. Broadcasts
             // are no-ops, so this exercises the single-operator lifecycle path.
             let instance_key_pair = K256Ecdsa::generate_with_seed(None)?;
-            let local_key = libp2p::identity::Keypair::generate_ed25519();
+            let local_key = libp2p_identity::Keypair::generate_ed25519();
             let net_config = NetConfig::<K256Ecdsa> {
                 network_name: "distributed-training-lifecycle".to_string(),
                 instance_id: "1.0.0".to_string(),
