@@ -3652,7 +3652,7 @@ dependencies = [
  "futures",
  "hex",
  "k256",
- "libp2p",
+ "libp2p-identity",
  "ndarray",
  "prometheus 0.13.4",
  "rand 0.8.6",
