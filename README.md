@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/tangle-network/training-blueprint/actions"><img src="https://img.shields.io/github/actions/workflow/status/tangle-network/training-blueprint/ci.yml?branch=main&style=flat-square" alt="Build Status"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License"></a>
-  <a href="https://discord.gg/tangle"><img src="https://img.shields.io/discord/tangle?style=flat-square" alt="Discord"></a>
+  <a href="https://discord.com/invite/cv8EfJu3Tn"><img src="https://img.shields.io/badge/Discord-Join%20Chat-7289da?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
 <p align="center">
